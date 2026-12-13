@@ -1,0 +1,501 @@
+customer_id,frequency,monetary,recency_days,R,F,M,segment,customer_type,industry_segment,region
+C0001,34,43201680,47,2,2,2,Loyal,Retail,Construction,East
+C0002,51,56261100,116,1,3,3,At Risk,Fleet Owner,Manufacturing,South
+C0003,38,35112260,63,2,2,1,Others,Government,Logistics,West
+C0004,46,47754210,1,3,3,2,Champion,Fleet Owner,Logistics,South
+C0005,45,58882280,89,1,3,3,At Risk,Dealer,Construction,West
+C0006,40,51412280,121,1,3,3,At Risk,Government,Construction,West
+C0007,31,28648240,59,2,1,1,Others,Corporate,Manufacturing,West
+C0008,34,37972100,169,1,2,1,Others,Corporate,Logistics,West
+C0009,34,54041610,58,2,2,3,Loyal,Corporate,Rental,West
+C0010,46,49509380,35,2,3,3,Loyal,Dealer,Construction,South
+C0011,41,44933810,40,2,3,2,Loyal,Retail,Infrastructure,West
+C0012,37,41835630,83,1,2,2,At Risk,Fleet Owner,Logistics,South
+C0013,44,60328180,66,2,3,3,Loyal,Dealer,Construction,West
+C0014,27,32598320,11,3,1,1,Others,Fleet Owner,Construction,East
+C0015,34,47922560,46,2,2,2,Loyal,Government,Rental,West
+C0016,35,55572340,14,3,2,3,Champion,Government,Rental,East
+C0017,39,46409400,11,3,3,2,Champion,Government,Infrastructure,South
+C0018,31,38692710,48,2,1,1,Others,Retail,Construction,West
+C0019,37,33389880,22,3,2,1,Others,Government,Logistics,East
+C0020,37,33443220,76,1,2,1,Others,Dealer,Logistics,East
+C0021,45,47093630,92,1,3,2,At Risk,Corporate,Mining,South
+C0022,38,44575550,56,2,2,2,Loyal,Retail,Infrastructure,South
+C0023,32,45671740,5,3,1,2,Others,Corporate,Mining,South
+C0024,44,47587690,106,1,3,2,At Risk,Dealer,Rental,South
+C0025,38,55220350,136,1,2,3,At Risk,Corporate,Infrastructure,West
+C0026,36,47482150,3,3,2,2,Champion,Fleet Owner,Mining,North
+C0027,39,42577230,6,3,3,2,Champion,Fleet Owner,Logistics,West
+C0028,29,30031300,49,2,1,1,Others,Retail,Infrastructure,South
+C0029,38,45653420,185,1,2,2,At Risk,Dealer,Construction,South
+C0030,32,45703710,121,1,1,2,Others,Corporate,Construction,South
+C0031,34,39680260,141,1,2,1,Others,Government,Mining,East
+C0032,44,56493850,68,2,3,3,Loyal,Government,Logistics,West
+C0033,30,38713690,20,3,1,1,Others,Government,Mining,South
+C0034,32,33363540,87,1,1,1,Lost,Government,Construction,West
+C0035,38,41878010,50,2,2,2,Loyal,Dealer,Infrastructure,Central
+C0036,31,38418260,14,3,1,1,Others,Fleet Owner,Construction,East
+C0037,36,35689100,68,2,2,1,Others,Corporate,Construction,West
+C0038,36,45410090,33,2,2,2,Loyal,Fleet Owner,Rental,North
+C0039,38,49221640,34,2,2,3,Loyal,Fleet Owner,Rental,South
+C0040,43,42259970,11,3,3,2,Champion,Government,Logistics,North
+C0041,38,53358620,204,1,2,3,At Risk,Government,Rental,South
+C0042,41,57941340,80,1,3,3,At Risk,Fleet Owner,Rental,South
+C0043,36,37467660,201,1,2,1,Others,Corporate,Construction,South
+C0044,34,38929350,45,2,2,1,Others,Government,Mining,West
+C0045,42,59085670,17,3,3,3,Champion,Corporate,Rental,East
+C0046,46,68236200,23,3,3,3,Champion,Retail,Rental,West
+C0047,30,45416100,129,1,1,2,Others,Corporate,Rental,West
+C0048,31,38811940,111,1,1,1,Lost,Dealer,Mining,South
+C0049,39,64589840,7,3,3,3,Champion,Dealer,Manufacturing,South
+C0050,27,44016360,18,3,1,2,Others,Dealer,Mining,East
+C0051,36,46593280,47,2,2,2,Loyal,Retail,Infrastructure,North
+C0052,35,44420040,21,3,2,2,Champion,Government,Manufacturing,North East
+C0053,27,35369930,105,1,1,1,Lost,Fleet Owner,Construction,North
+C0054,37,49743760,18,3,2,3,Champion,Fleet Owner,Manufacturing,South
+C0055,32,46311140,21,3,1,2,Others,Dealer,Construction,North
+C0056,36,47730860,52,2,2,2,Loyal,Dealer,Mining,North
+C0057,32,39001020,28,3,1,1,Others,Retail,Logistics,East
+C0058,40,44606750,8,3,3,2,Champion,Retail,Infrastructure,West
+C0059,32,44636580,12,3,1,2,Others,Retail,Manufacturing,South
+C0060,44,60575030,38,2,3,3,Loyal,Dealer,Mining,South
+C0061,29,26564250,115,1,1,1,Lost,Dealer,Construction,West
+C0062,36,61918150,62,2,2,3,Loyal,Dealer,Construction,South
+C0063,38,56519080,13,3,2,3,Champion,Retail,Rental,North
+C0064,32,45390350,75,1,1,2,Others,Corporate,Manufacturing,North
+C0065,36,46865770,20,3,2,2,Champion,Corporate,Mining,West
+C0066,32,42371560,82,1,1,2,Others,Retail,Manufacturing,Central
+C0067,31,43570420,2,3,1,2,Others,Retail,Manufacturing,West
+C0068,39,45062980,26,3,3,2,Champion,Retail,Mining,North
+C0069,47,60517360,21,3,3,3,Champion,Dealer,Logistics,North
+C0070,41,60254230,12,3,3,3,Champion,Government,Logistics,West
+C0071,42,56572600,36,2,3,3,Loyal,Corporate,Rental,North
+C0072,26,43449850,9,3,1,2,Others,Government,Logistics,West
+C0073,32,44726770,50,2,1,2,Others,Corporate,Rental,North
+C0074,39,39627770,1,3,3,1,Others,Fleet Owner,Infrastructure,East
+C0075,33,39435130,73,1,1,1,Lost,Retail,Mining,South
+C0076,45,62759940,87,1,3,3,At Risk,Government,Mining,South
+C0077,34,45390570,16,3,2,2,Champion,Corporate,Mining,North
+C0078,31,33430220,193,1,1,1,Lost,Dealer,Rental,South
+C0079,31,36993090,34,2,1,1,Others,Retail,Rental,North
+C0080,42,44386690,59,2,3,2,Loyal,Retail,Mining,South
+C0081,37,44271750,9,3,2,2,Champion,Corporate,Rental,West
+C0082,46,60929520,14,3,3,3,Champion,Fleet Owner,Manufacturing,West
+C0083,45,70378740,89,1,3,3,At Risk,Dealer,Infrastructure,North
+C0084,39,57484480,101,1,3,3,At Risk,Corporate,Logistics,West
+C0085,37,47385290,103,1,2,2,At Risk,Retail,Mining,South
+C0086,29,46746570,40,2,1,2,Others,Retail,Construction,West
+C0087,39,39608130,15,3,3,1,Others,Government,Logistics,South
+C0088,36,44991010,148,1,2,2,At Risk,Corporate,Infrastructure,West
+C0089,37,37054300,48,2,2,1,Others,Corporate,Rental,West
+C0090,43,40810370,71,1,3,1,Others,Government,Infrastructure,North
+C0091,30,30689510,116,1,1,1,Lost,Retail,Construction,South
+C0092,36,36740510,155,1,2,1,Others,Fleet Owner,Logistics,West
+C0093,36,45460060,31,2,2,2,Loyal,Dealer,Manufacturing,South
+C0094,31,36407440,103,1,1,1,Lost,Corporate,Logistics,West
+C0095,29,43640740,6,3,1,2,Others,Fleet Owner,Logistics,West
+C0096,34,40828880,2,3,2,1,Others,Corporate,Construction,South
+C0097,26,37217840,16,3,1,1,Others,Corporate,Construction,West
+C0098,35,44013350,14,3,2,2,Champion,Corporate,Mining,East
+C0099,44,44372200,6,3,3,2,Champion,Fleet Owner,Rental,South
+C0100,38,38016250,113,1,2,1,Others,Government,Construction,North
+C0101,38,49185770,83,1,2,2,At Risk,Corporate,Logistics,South
+C0102,34,56370590,69,1,2,3,At Risk,Government,Infrastructure,East
+C0103,40,59164240,125,1,3,3,At Risk,Dealer,Infrastructure,South
+C0104,34,33092730,2,3,2,1,Others,Fleet Owner,Infrastructure,South
+C0105,41,44966360,36,2,3,2,Loyal,Government,Logistics,North
+C0106,39,45839560,50,2,3,2,Loyal,Dealer,Infrastructure,Central
+C0107,49,66825070,21,3,3,3,Champion,Fleet Owner,Construction,North
+C0108,24,24485250,3,3,1,1,Others,Corporate,Rental,North
+C0109,44,54539050,23,3,3,3,Champion,Retail,Mining,South
+C0110,42,71230450,194,1,3,3,At Risk,Dealer,Logistics,Central
+C0111,33,43914790,16,3,1,2,Others,Corporate,Construction,South
+C0112,33,36333120,31,2,1,1,Others,Fleet Owner,Mining,South
+C0113,41,61701750,9,3,3,3,Champion,Corporate,Logistics,South
+C0114,33,38178710,96,1,1,1,Lost,Retail,Mining,East
+C0115,29,34787020,34,2,1,1,Others,Fleet Owner,Mining,South
+C0116,35,50227070,157,1,2,3,At Risk,Dealer,Construction,North
+C0117,31,30628680,142,1,1,1,Lost,Government,Mining,North East
+C0118,32,32892640,22,3,1,1,Others,Retail,Rental,South
+C0119,51,52748640,67,2,3,3,Loyal,Government,Manufacturing,West
+C0120,34,39523350,47,2,2,1,Others,Fleet Owner,Construction,South
+C0121,34,36904340,31,2,2,1,Others,Government,Construction,West
+C0122,31,37712330,57,2,1,1,Others,Dealer,Rental,North East
+C0123,36,54900300,58,2,2,3,Loyal,Corporate,Infrastructure,East
+C0124,42,43084310,58,2,3,2,Loyal,Dealer,Construction,West
+C0125,30,25077820,23,3,1,1,Others,Government,Mining,West
+C0126,33,50213860,271,1,1,3,Others,Dealer,Manufacturing,South
+C0127,28,38456060,190,1,1,1,Lost,Government,Construction,East
+C0128,33,54226840,14,3,1,3,Others,Retail,Mining,West
+C0129,36,59941820,62,2,2,3,Loyal,Corporate,Mining,North
+C0130,39,47103710,46,2,3,2,Loyal,Government,Mining,West
+C0131,32,46237660,201,1,1,2,Others,Corporate,Rental,South
+C0132,37,38534330,92,1,2,1,Others,Corporate,Construction,Central
+C0133,29,40181100,269,1,1,1,Lost,Government,Mining,South
+C0134,48,66943890,38,2,3,3,Loyal,Fleet Owner,Infrastructure,West
+C0135,35,49182970,127,1,2,2,At Risk,Retail,Rental,South
+C0136,37,35915090,49,2,2,1,Others,Dealer,Mining,West
+C0137,21,33571570,205,1,1,1,Lost,Dealer,Infrastructure,South
+C0138,34,49111730,7,3,2,2,Champion,Corporate,Mining,South
+C0139,29,29295750,62,2,1,1,Others,Government,Mining,West
+C0140,37,47230520,38,2,2,2,Loyal,Retail,Logistics,West
+C0141,36,51926540,47,2,2,3,Loyal,Corporate,Rental,West
+C0142,45,66580100,24,3,3,3,Champion,Retail,Manufacturing,West
+C0143,27,35058490,152,1,1,1,Lost,Corporate,Infrastructure,South
+C0144,25,31072090,131,1,1,1,Lost,Fleet Owner,Construction,West
+C0145,33,27079080,3,3,1,1,Others,Retail,Construction,West
+C0146,30,48058590,1,3,1,2,Others,Retail,Mining,West
+C0147,30,34566290,10,3,1,1,Others,Dealer,Rental,North
+C0148,35,43008380,23,3,2,2,Champion,Government,Construction,South
+C0149,38,51241680,20,3,2,3,Champion,Government,Manufacturing,West
+C0150,30,32673410,53,2,1,1,Others,Fleet Owner,Manufacturing,West
+C0151,27,31051670,34,2,1,1,Others,Government,Infrastructure,East
+C0152,40,48907690,44,2,3,2,Loyal,Corporate,Manufacturing,South
+C0153,56,84966970,20,3,3,3,Champion,Retail,Rental,East
+C0154,45,58187170,133,1,3,3,At Risk,Fleet Owner,Logistics,North
+C0155,31,32588940,15,3,1,1,Others,Fleet Owner,Mining,East
+C0156,33,52631480,106,1,1,3,Others,Government,Manufacturing,South
+C0157,34,43654580,2,3,2,2,Champion,Dealer,Infrastructure,North
+C0158,36,46231390,97,1,2,2,At Risk,Corporate,Infrastructure,East
+C0159,34,39245590,6,3,2,1,Others,Dealer,Construction,South
+C0160,44,55534390,39,2,3,3,Loyal,Retail,Rental,West
+C0161,37,47774340,45,2,2,2,Loyal,Dealer,Mining,West
+C0162,28,48770920,79,1,1,2,Others,Retail,Mining,East
+C0163,38,36480350,149,1,2,1,Others,Dealer,Logistics,West
+C0164,36,35851210,49,2,2,1,Others,Government,Construction,North
+C0165,50,62168180,8,3,3,3,Champion,Fleet Owner,Manufacturing,North
+C0166,32,54482720,24,3,1,3,Others,Fleet Owner,Manufacturing,West
+C0167,31,39616580,4,3,1,1,Others,Retail,Mining,West
+C0168,34,50309900,14,3,2,3,Champion,Dealer,Infrastructure,West
+C0169,40,54509920,66,2,3,3,Loyal,Fleet Owner,Construction,West
+C0170,27,30542780,12,3,1,1,Others,Government,Construction,South
+C0171,30,43403890,74,1,1,2,Others,Fleet Owner,Construction,South
+C0172,37,44967390,35,2,2,2,Loyal,Dealer,Manufacturing,South
+C0173,31,45510430,75,1,1,2,Others,Retail,Logistics,South
+C0174,29,23386250,29,3,1,1,Others,Government,Mining,West
+C0175,36,46583410,61,2,2,2,Loyal,Fleet Owner,Rental,East
+C0176,42,52504460,147,1,3,3,At Risk,Dealer,Logistics,South
+C0177,28,28125780,7,3,1,1,Others,Dealer,Construction,West
+C0178,54,70236970,23,3,3,3,Champion,Dealer,Logistics,East
+C0179,32,34009700,164,1,1,1,Lost,Government,Infrastructure,South
+C0180,27,23677460,22,3,1,1,Others,Fleet Owner,Logistics,South
+C0181,36,41700450,17,3,2,2,Champion,Government,Construction,West
+C0182,29,32105700,151,1,1,1,Lost,Dealer,Infrastructure,East
+C0183,27,25426200,27,3,1,1,Others,Government,Mining,West
+C0184,29,48287230,34,2,1,2,Others,Retail,Rental,South
+C0185,33,37319640,107,1,1,1,Lost,Dealer,Logistics,West
+C0186,40,55408900,21,3,3,3,Champion,Fleet Owner,Infrastructure,East
+C0187,30,36769950,54,2,1,1,Others,Retail,Rental,North
+C0188,39,42691360,5,3,3,2,Champion,Corporate,Logistics,West
+C0189,35,47996060,51,2,2,2,Loyal,Government,Manufacturing,South
+C0190,35,44179380,3,3,2,2,Champion,Retail,Manufacturing,North
+C0191,29,51572860,20,3,1,3,Others,Corporate,Manufacturing,South
+C0192,40,54295880,125,1,3,3,At Risk,Fleet Owner,Logistics,East
+C0193,38,53179600,32,2,2,3,Loyal,Dealer,Infrastructure,West
+C0194,33,37787710,6,3,1,1,Others,Fleet Owner,Construction,South
+C0195,31,44526020,4,3,1,2,Others,Fleet Owner,Logistics,East
+C0196,48,55921870,65,2,3,3,Loyal,Fleet Owner,Rental,North East
+C0197,47,60798070,75,1,3,3,At Risk,Government,Manufacturing,West
+C0198,36,49819290,153,1,2,3,At Risk,Government,Mining,West
+C0199,33,38456880,72,1,1,1,Lost,Government,Mining,West
+C0200,47,66268870,37,2,3,3,Loyal,Retail,Logistics,East
+C0201,47,63133600,19,3,3,3,Champion,Dealer,Infrastructure,South
+C0202,28,39546540,102,1,1,1,Lost,Government,Logistics,North
+C0203,35,42161670,43,2,2,2,Loyal,Government,Manufacturing,West
+C0204,31,31359900,24,3,1,1,Others,Retail,Rental,South
+C0205,33,40742250,47,2,1,1,Others,Retail,Construction,North
+C0206,40,70279540,21,3,3,3,Champion,Retail,Construction,West
+C0207,45,68312200,80,1,3,3,At Risk,Corporate,Rental,East
+C0208,30,36866060,2,3,1,1,Others,Fleet Owner,Logistics,North
+C0209,44,51373630,40,2,3,3,Loyal,Corporate,Infrastructure,East
+C0210,30,41928210,36,2,1,2,Others,Retail,Infrastructure,West
+C0211,42,46705690,42,2,3,2,Loyal,Fleet Owner,Manufacturing,South
+C0212,31,35519950,131,1,1,1,Lost,Retail,Infrastructure,North East
+C0213,30,51921070,123,1,1,3,Others,Fleet Owner,Rental,West
+C0214,31,39709250,6,3,1,1,Others,Corporate,Rental,West
+C0215,49,58120530,8,3,3,3,Champion,Corporate,Rental,South
+C0216,39,48655520,42,2,3,2,Loyal,Government,Mining,East
+C0217,36,48179740,14,3,2,2,Champion,Corporate,Infrastructure,North
+C0218,36,34801450,77,1,2,1,Others,Fleet Owner,Construction,West
+C0219,39,47075000,11,3,3,2,Champion,Government,Manufacturing,West
+C0220,43,41988750,56,2,3,2,Loyal,Government,Infrastructure,Central
+C0221,44,64336800,118,1,3,3,At Risk,Dealer,Logistics,North
+C0222,41,44904020,19,3,3,2,Champion,Fleet Owner,Logistics,North
+C0223,33,42492870,78,1,1,2,Others,Corporate,Logistics,West
+C0224,36,42395680,62,2,2,2,Loyal,Retail,Manufacturing,East
+C0225,48,54324600,168,1,3,3,At Risk,Fleet Owner,Logistics,North
+C0226,26,36902950,95,1,1,1,Lost,Dealer,Logistics,West
+C0227,34,45457070,69,1,2,2,At Risk,Fleet Owner,Infrastructure,East
+C0228,34,47933580,113,1,2,2,At Risk,Government,Construction,South
+C0229,28,34806810,33,2,1,1,Others,Government,Mining,East
+C0230,38,48757760,62,2,2,2,Loyal,Dealer,Infrastructure,North
+C0231,32,40582530,54,2,1,1,Others,Government,Infrastructure,West
+C0232,37,45159600,3,3,2,2,Champion,Government,Mining,South
+C0233,28,39173800,72,1,1,1,Lost,Government,Logistics,East
+C0234,29,56717930,6,3,1,3,Others,Corporate,Infrastructure,West
+C0235,38,47454230,113,1,2,2,At Risk,Fleet Owner,Mining,East
+C0236,41,45446800,68,2,3,2,Loyal,Corporate,Mining,West
+C0237,44,58676380,78,1,3,3,At Risk,Dealer,Infrastructure,South
+C0238,30,28891440,282,1,1,1,Lost,Corporate,Construction,South
+C0239,32,35255050,66,2,1,1,Others,Government,Logistics,South
+C0240,46,72778580,52,2,3,3,Loyal,Corporate,Manufacturing,South
+C0241,39,57604400,62,2,3,3,Loyal,Government,Construction,West
+C0242,47,57416320,44,2,3,3,Loyal,Government,Construction,South
+C0243,28,33315370,22,3,1,1,Others,Government,Construction,North
+C0244,44,60886580,23,3,3,3,Champion,Government,Logistics,North
+C0245,33,44342070,32,2,1,2,Others,Dealer,Logistics,South
+C0246,35,60399770,60,2,2,3,Loyal,Retail,Manufacturing,North
+C0247,39,53174220,49,2,3,3,Loyal,Corporate,Logistics,East
+C0248,30,35510400,28,3,1,1,Others,Fleet Owner,Rental,West
+C0249,35,49712310,120,1,2,3,At Risk,Corporate,Construction,West
+C0250,43,58330380,12,3,3,3,Champion,Government,Infrastructure,East
+C0251,36,47504560,179,1,2,2,At Risk,Dealer,Mining,North
+C0252,34,35584220,86,1,2,1,Others,Retail,Construction,South
+C0253,39,57279120,35,2,3,3,Loyal,Retail,Rental,West
+C0254,48,70227620,98,1,3,3,At Risk,Dealer,Mining,West
+C0255,45,55876690,51,2,3,3,Loyal,Retail,Infrastructure,South
+C0256,30,46110780,104,1,1,2,Others,Corporate,Infrastructure,North East
+C0257,43,59812600,9,3,3,3,Champion,Corporate,Logistics,North
+C0258,28,48830880,83,1,1,2,Others,Corporate,Mining,South
+C0259,33,47259670,19,3,1,2,Others,Fleet Owner,Logistics,South
+C0260,32,43590270,118,1,1,2,Others,Dealer,Logistics,South
+C0261,33,49449470,26,3,1,3,Others,Dealer,Manufacturing,North
+C0262,26,28771050,28,3,1,1,Others,Corporate,Logistics,North
+C0263,35,48351480,61,2,2,2,Loyal,Government,Rental,South
+C0264,36,52753710,60,2,2,3,Loyal,Retail,Infrastructure,West
+C0265,29,37594220,96,1,1,1,Lost,Retail,Mining,West
+C0266,35,39797800,99,1,2,1,Others,Fleet Owner,Rental,South
+C0267,29,36465390,282,1,1,1,Lost,Fleet Owner,Infrastructure,South
+C0268,32,49962270,86,1,1,3,Others,Government,Mining,West
+C0269,41,48367030,40,2,3,2,Loyal,Government,Mining,South
+C0270,43,53374960,12,3,3,3,Champion,Corporate,Manufacturing,North
+C0271,24,29644660,36,2,1,1,Others,Corporate,Infrastructure,South
+C0272,39,59253070,19,3,3,3,Champion,Government,Construction,North
+C0273,37,47764950,1,3,2,2,Champion,Dealer,Manufacturing,East
+C0274,39,42946740,188,1,3,2,At Risk,Dealer,Mining,North
+C0275,45,50445750,56,2,3,3,Loyal,Fleet Owner,Construction,West
+C0276,44,52803770,3,3,3,3,Champion,Dealer,Manufacturing,Central
+C0277,36,34361720,109,1,2,1,Others,Dealer,Logistics,West
+C0278,38,37042540,29,3,2,1,Others,Fleet Owner,Logistics,West
+C0279,26,27795350,50,2,1,1,Others,Dealer,Rental,West
+C0280,42,46383310,57,2,3,2,Loyal,Corporate,Construction,West
+C0281,26,36333020,190,1,1,1,Lost,Government,Logistics,South
+C0282,44,54475470,8,3,3,3,Champion,Government,Logistics,East
+C0283,31,34916310,119,1,1,1,Lost,Retail,Logistics,North
+C0284,41,54612880,9,3,3,3,Champion,Corporate,Manufacturing,East
+C0285,47,42474460,27,3,3,2,Champion,Government,Infrastructure,West
+C0286,36,47333390,3,3,2,2,Champion,Dealer,Construction,South
+C0287,36,43261120,35,2,2,2,Loyal,Dealer,Manufacturing,South
+C0288,55,76291160,75,1,3,3,At Risk,Dealer,Infrastructure,North
+C0289,35,39396940,64,2,2,1,Others,Corporate,Logistics,South
+C0290,40,45014240,47,2,3,2,Loyal,Corporate,Construction,West
+C0291,46,61983900,29,3,3,3,Champion,Retail,Construction,South
+C0292,27,24356960,248,1,1,1,Lost,Corporate,Rental,Central
+C0293,36,52424230,98,1,2,3,At Risk,Dealer,Logistics,West
+C0294,45,62587650,5,3,3,3,Champion,Government,Infrastructure,South
+C0295,38,51330170,84,1,2,3,At Risk,Corporate,Mining,East
+C0296,40,44706560,55,2,3,2,Loyal,Corporate,Manufacturing,East
+C0297,34,57279920,184,1,2,3,At Risk,Fleet Owner,Rental,South
+C0298,33,36725200,42,2,2,1,Others,Fleet Owner,Construction,South
+C0299,34,37822560,124,1,2,1,Others,Retail,Logistics,South
+C0300,40,57051500,44,2,3,3,Loyal,Dealer,Mining,North
+C0301,46,50074420,13,3,3,3,Champion,Dealer,Mining,East
+C0302,36,49894150,8,3,2,3,Champion,Fleet Owner,Mining,West
+C0303,27,25492220,31,2,1,1,Others,Corporate,Mining,West
+C0304,48,67903880,7,3,3,3,Champion,Dealer,Construction,North
+C0305,31,37914410,35,2,1,1,Others,Fleet Owner,Logistics,North
+C0306,42,54784400,16,3,3,3,Champion,Fleet Owner,Manufacturing,East
+C0307,42,57776220,38,2,3,3,Loyal,Dealer,Manufacturing,West
+C0308,33,39549470,20,3,2,1,Others,Retail,Mining,North
+C0309,31,29869120,15,3,1,1,Others,Government,Manufacturing,West
+C0310,39,46376420,55,2,3,2,Loyal,Government,Infrastructure,East
+C0311,41,54370990,106,1,3,3,At Risk,Government,Infrastructure,North
+C0312,37,51311620,45,2,2,3,Loyal,Government,Construction,West
+C0313,30,37841680,121,1,1,1,Lost,Corporate,Mining,West
+C0314,36,46037410,97,1,2,2,At Risk,Retail,Logistics,East
+C0315,40,48208830,15,3,3,2,Champion,Dealer,Rental,West
+C0316,33,35655050,101,1,2,1,Others,Dealer,Manufacturing,East
+C0317,32,34026890,7,3,1,1,Others,Corporate,Manufacturing,South
+C0318,36,48754200,76,1,2,2,At Risk,Corporate,Logistics,North
+C0319,33,47364750,24,3,2,2,Champion,Dealer,Mining,South
+C0320,34,42001120,2,3,2,2,Champion,Retail,Construction,North
+C0321,38,42809230,187,1,3,2,At Risk,Retail,Logistics,South
+C0322,28,32200600,22,3,1,1,Others,Government,Construction,West
+C0323,36,39487910,10,3,2,1,Others,Government,Manufacturing,West
+C0324,35,41098360,130,1,2,2,At Risk,Corporate,Mining,South
+C0325,30,41524630,53,2,1,2,Others,Corporate,Rental,East
+C0326,42,51922180,2,3,3,3,Champion,Government,Mining,East
+C0327,43,47883020,26,3,3,2,Champion,Retail,Mining,West
+C0328,37,49201820,27,3,2,2,Champion,Government,Rental,East
+C0329,36,50414010,6,3,2,3,Champion,Dealer,Infrastructure,Central
+C0330,38,42673670,144,1,3,2,At Risk,Retail,Infrastructure,East
+C0331,42,53327060,17,3,3,3,Champion,Dealer,Logistics,North
+C0332,35,35068830,51,2,2,1,Others,Corporate,Mining,South
+C0333,39,49686600,30,3,3,3,Champion,Corporate,Mining,South
+C0334,33,29449120,130,1,2,1,Others,Corporate,Mining,South
+C0335,38,47401100,59,2,3,2,Loyal,Government,Infrastructure,North East
+C0336,33,30736480,97,1,2,1,Others,Government,Rental,East
+C0337,34,57585510,129,1,2,3,At Risk,Corporate,Manufacturing,North
+C0338,33,40964750,39,2,2,2,Loyal,Corporate,Rental,West
+C0339,24,31557880,138,1,1,1,Lost,Fleet Owner,Logistics,South
+C0340,35,49824870,28,3,2,3,Champion,Government,Mining,South
+C0341,36,52480080,86,1,2,3,At Risk,Fleet Owner,Mining,North
+C0342,36,57066210,84,1,2,3,At Risk,Dealer,Infrastructure,North
+C0343,40,53611870,41,2,3,3,Loyal,Corporate,Construction,West
+C0344,28,37729300,198,1,1,1,Lost,Fleet Owner,Mining,West
+C0345,40,39617420,42,2,3,1,Others,Retail,Infrastructure,West
+C0346,39,42873560,47,2,3,2,Loyal,Retail,Construction,East
+C0347,24,17721530,29,3,1,1,Others,Retail,Mining,North
+C0348,34,39978280,69,1,2,1,Others,Retail,Logistics,North
+C0349,33,44485700,74,1,2,2,At Risk,Corporate,Rental,West
+C0350,32,32353150,37,2,1,1,Others,Dealer,Logistics,North East
+C0351,34,35183170,111,1,2,1,Others,Corporate,Rental,East
+C0352,30,31581590,51,2,1,1,Others,Corporate,Mining,South
+C0353,27,25154270,85,1,1,1,Lost,Dealer,Manufacturing,North
+C0354,37,44585860,7,3,2,2,Champion,Corporate,Logistics,South
+C0355,32,46214030,14,3,1,2,Others,Government,Infrastructure,South
+C0356,45,62479450,27,3,3,3,Champion,Dealer,Mining,East
+C0357,28,45252290,45,2,1,2,Others,Corporate,Mining,West
+C0358,36,46632120,92,1,2,2,At Risk,Government,Infrastructure,West
+C0359,46,67221300,34,2,3,3,Loyal,Fleet Owner,Mining,South
+C0360,31,42914200,45,2,1,2,Others,Dealer,Construction,West
+C0361,32,41202210,97,1,1,2,Others,Government,Logistics,South
+C0362,37,41935190,82,1,2,2,At Risk,Corporate,Rental,West
+C0363,32,42048290,55,2,1,2,Others,Fleet Owner,Logistics,South
+C0364,32,42733560,44,2,1,2,Others,Government,Infrastructure,East
+C0365,39,47362240,108,1,3,2,At Risk,Government,Manufacturing,East
+C0366,26,34264010,67,2,1,1,Others,Corporate,Logistics,East
+C0367,27,45173860,58,2,1,2,Others,Fleet Owner,Logistics,South
+C0368,31,40673710,61,2,1,1,Others,Fleet Owner,Construction,South
+C0369,40,50690940,19,3,3,3,Champion,Government,Manufacturing,West
+C0370,36,42286970,14,3,2,2,Champion,Corporate,Infrastructure,East
+C0371,47,64331600,60,2,3,3,Loyal,Retail,Rental,South
+C0372,36,41513200,175,1,2,2,At Risk,Government,Logistics,South
+C0373,38,54767460,121,1,3,3,At Risk,Corporate,Manufacturing,South
+C0374,41,53669570,22,3,3,3,Champion,Corporate,Manufacturing,West
+C0375,42,63738420,59,2,3,3,Loyal,Fleet Owner,Mining,West
+C0376,29,40903770,38,2,1,2,Others,Retail,Construction,North
+C0377,37,53755340,25,3,2,3,Champion,Dealer,Logistics,West
+C0378,35,39739040,46,2,2,1,Others,Retail,Manufacturing,North
+C0379,41,50443570,17,3,3,3,Champion,Retail,Mining,West
+C0380,50,61154260,59,2,3,3,Loyal,Fleet Owner,Manufacturing,South
+C0381,29,48585550,45,2,1,2,Others,Corporate,Mining,South
+C0382,33,33715150,43,2,2,1,Others,Retail,Manufacturing,South
+C0383,41,53480050,43,2,3,3,Loyal,Fleet Owner,Infrastructure,North
+C0384,39,56692240,114,1,3,3,At Risk,Retail,Construction,South
+C0385,37,52865670,100,1,2,3,At Risk,Corporate,Manufacturing,West
+C0386,32,38385820,58,2,1,1,Others,Retail,Construction,North
+C0387,34,37034600,67,2,2,1,Others,Dealer,Infrastructure,East
+C0388,27,30890020,20,3,1,1,Others,Fleet Owner,Infrastructure,West
+C0389,30,38241650,37,2,1,1,Others,Retail,Mining,West
+C0390,32,50314950,53,2,1,3,Others,Fleet Owner,Construction,North
+C0391,33,36944480,32,2,2,1,Others,Government,Construction,West
+C0392,31,30249660,20,3,1,1,Others,Fleet Owner,Logistics,East
+C0393,39,40195010,14,3,3,1,Others,Retail,Rental,East
+C0394,40,54868190,41,2,3,3,Loyal,Government,Construction,South
+C0395,44,50643860,12,3,3,3,Champion,Corporate,Manufacturing,East
+C0396,38,50680080,25,3,3,3,Champion,Government,Manufacturing,West
+C0397,36,44216230,40,2,2,2,Loyal,Fleet Owner,Mining,West
+C0398,35,45379170,30,3,2,2,Champion,Government,Rental,South
+C0399,39,46532600,7,3,3,2,Champion,Fleet Owner,Rental,South
+C0400,35,40610020,70,1,2,1,Others,Government,Infrastructure,North
+C0401,36,45711960,68,2,2,2,Loyal,Government,Logistics,North East
+C0402,35,34212640,173,1,2,1,Others,Fleet Owner,Rental,South
+C0403,45,63236900,22,3,3,3,Champion,Government,Construction,East
+C0404,31,36224330,6,3,1,1,Others,Government,Mining,West
+C0405,32,39790100,190,1,1,1,Lost,Corporate,Infrastructure,West
+C0406,32,50826330,82,1,1,3,Others,Dealer,Logistics,West
+C0407,38,42882880,7,3,3,2,Champion,Dealer,Logistics,South
+C0408,36,47201090,60,2,2,2,Loyal,Government,Infrastructure,South
+C0409,45,47755320,84,1,3,2,At Risk,Government,Logistics,West
+C0410,39,46906860,35,2,3,2,Loyal,Corporate,Mining,South
+C0411,43,56645350,20,3,3,3,Champion,Corporate,Mining,South
+C0412,32,33987820,218,1,1,1,Lost,Corporate,Infrastructure,East
+C0413,41,48986230,54,2,3,2,Loyal,Fleet Owner,Manufacturing,South
+C0414,40,52044170,1,3,3,3,Champion,Dealer,Construction,South
+C0415,33,53841670,82,1,2,3,At Risk,Government,Infrastructure,North East
+C0416,37,36145900,73,1,2,1,Others,Dealer,Manufacturing,South
+C0417,32,40806780,112,1,1,1,Lost,Fleet Owner,Mining,East
+C0418,30,37023670,48,2,1,1,Others,Government,Mining,West
+C0419,31,48221790,93,1,1,2,Others,Fleet Owner,Logistics,West
+C0420,46,72545910,40,2,3,3,Loyal,Retail,Rental,South
+C0421,38,54492210,194,1,3,3,At Risk,Retail,Construction,South
+C0422,37,51607190,58,2,2,3,Loyal,Government,Construction,South
+C0423,30,36819280,53,2,1,1,Others,Dealer,Infrastructure,South
+C0424,35,45692330,100,1,2,2,At Risk,Retail,Construction,West
+C0425,41,53232320,23,3,3,3,Champion,Dealer,Manufacturing,South
+C0426,35,44884200,29,3,2,2,Champion,Dealer,Infrastructure,North East
+C0427,41,41731940,36,2,3,2,Loyal,Corporate,Mining,West
+C0428,43,52052170,128,1,3,3,At Risk,Retail,Construction,North
+C0429,42,54510440,72,1,3,3,At Risk,Fleet Owner,Logistics,West
+C0430,27,35197560,82,1,1,1,Lost,Retail,Manufacturing,West
+C0431,28,35920190,180,1,1,1,Lost,Government,Logistics,West
+C0432,37,38717560,89,1,2,1,Others,Fleet Owner,Mining,South
+C0433,31,44764880,219,1,1,2,Others,Dealer,Infrastructure,North
+C0434,33,42768890,67,2,2,2,Loyal,Corporate,Mining,Central
+C0435,50,57957990,61,2,3,3,Loyal,Dealer,Manufacturing,South
+C0436,34,45357190,17,3,2,2,Champion,Fleet Owner,Logistics,East
+C0437,30,36305140,11,3,1,1,Others,Dealer,Mining,West
+C0438,39,48432400,122,1,3,2,At Risk,Corporate,Rental,East
+C0439,36,37351400,10,3,2,1,Others,Dealer,Construction,South
+C0440,44,64680520,72,1,3,3,At Risk,Retail,Manufacturing,South
+C0441,31,37017660,74,1,1,1,Lost,Dealer,Construction,North
+C0442,33,41966020,73,1,2,2,At Risk,Dealer,Logistics,East
+C0443,40,50982660,44,2,3,3,Loyal,Dealer,Infrastructure,East
+C0444,30,39970050,359,1,1,1,Lost,Dealer,Manufacturing,South
+C0445,28,44860580,4,3,1,2,Others,Government,Mining,East
+C0446,34,40839770,77,1,2,1,Others,Retail,Logistics,South
+C0447,33,48124660,9,3,2,2,Champion,Fleet Owner,Rental,East
+C0448,36,53706280,21,3,2,3,Champion,Fleet Owner,Logistics,East
+C0449,32,43705510,43,2,1,2,Others,Fleet Owner,Logistics,West
+C0450,38,43401530,111,1,3,2,At Risk,Fleet Owner,Construction,East
+C0451,37,38981780,179,1,2,1,Others,Government,Manufacturing,East
+C0452,35,31479440,5,3,2,1,Others,Fleet Owner,Mining,South
+C0453,31,46607160,31,2,1,2,Others,Dealer,Mining,East
+C0454,33,32847670,48,2,2,1,Others,Government,Mining,West
+C0455,35,49656280,35,2,2,3,Loyal,Retail,Logistics,Central
+C0456,27,24747800,77,1,1,1,Lost,Corporate,Mining,North
+C0457,33,44351780,47,2,2,2,Loyal,Retail,Manufacturing,East
+C0458,38,39941170,4,3,3,1,Others,Dealer,Manufacturing,West
+C0459,41,56361360,18,3,3,3,Champion,Retail,Logistics,East
+C0460,32,50664330,37,2,1,3,Others,Dealer,Logistics,South
+C0461,36,44543940,62,2,2,2,Loyal,Corporate,Infrastructure,North
+C0462,49,64949220,49,2,3,3,Loyal,Retail,Logistics,South
+C0463,35,43452000,132,1,2,2,At Risk,Dealer,Mining,West
+C0464,38,52908510,110,1,3,3,At Risk,Corporate,Infrastructure,North
+C0465,35,37783870,20,3,2,1,Others,Fleet Owner,Mining,South
+C0466,47,69276730,19,3,3,3,Champion,Retail,Manufacturing,South
+C0467,48,49361930,56,2,3,3,Loyal,Retail,Construction,North
+C0468,49,59022070,52,2,3,3,Loyal,Fleet Owner,Rental,South
+C0469,40,53714930,14,3,3,3,Champion,Government,Manufacturing,North
+C0470,36,38599240,96,1,2,1,Others,Government,Mining,South
+C0471,37,51389940,35,2,2,3,Loyal,Fleet Owner,Logistics,West
+C0472,34,43087580,39,2,2,2,Loyal,Dealer,Manufacturing,South
+C0473,26,32922260,47,2,1,1,Others,Government,Rental,South
+C0474,30,37863700,55,2,1,1,Others,Government,Logistics,West
+C0475,55,74442140,14,3,3,3,Champion,Fleet Owner,Construction,East
+C0476,34,57777740,94,1,2,3,At Risk,Fleet Owner,Infrastructure,North
+C0477,36,45286770,80,1,2,2,At Risk,Government,Construction,West
+C0478,44,59528290,3,3,3,3,Champion,Retail,Rental,North
+C0479,26,29592950,85,1,1,1,Lost,Retail,Construction,West
+C0480,34,38076520,38,2,2,1,Others,Government,Infrastructure,West
+C0481,39,47455190,1,3,3,2,Champion,Corporate,Logistics,South
+C0482,31,57846740,29,3,1,3,Others,Fleet Owner,Logistics,East
+C0483,47,75352940,14,3,3,3,Champion,Corporate,Rental,North
+C0484,27,37883370,52,2,1,1,Others,Fleet Owner,Mining,West
+C0485,28,46389160,92,1,1,2,Others,Fleet Owner,Rental,West
+C0486,34,41350080,86,1,2,2,At Risk,Government,Manufacturing,West
+C0487,26,31063950,289,1,1,1,Lost,Dealer,Mining,South
+C0488,37,52826960,36,2,2,3,Loyal,Government,Construction,South
+C0489,47,55400350,137,1,3,3,At Risk,Fleet Owner,Rental,South
+C0490,44,66510660,3,3,3,3,Champion,Government,Logistics,West
+C0491,27,51140830,181,1,1,3,Others,Dealer,Infrastructure,South
+C0492,35,48527140,57,2,2,2,Loyal,Dealer,Rental,East
+C0493,38,42934640,40,2,3,2,Loyal,Retail,Construction,South
+C0494,32,37868420,34,2,1,1,Others,Corporate,Construction,East
+C0495,48,74165320,37,2,3,3,Loyal,Fleet Owner,Infrastructure,North
+C0496,37,37818650,5,3,2,1,Others,Government,Infrastructure,East
+C0497,30,40341140,60,2,1,1,Others,Government,Logistics,South
+C0498,28,50845460,135,1,1,3,Others,Fleet Owner,Construction,East
+C0499,39,49218150,33,2,3,2,Loyal,Corporate,Construction,East
+C0500,27,34912870,25,3,1,1,Others,Corporate,Infrastructure,East

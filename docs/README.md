@@ -22,6 +22,7 @@ The data files are not included in this repository.
 | `week05/` | Inventory health, turnover, stock value and summary |
 | `week06/` | Warehouse operations analysis and summary |
 | `week07/` | Supplier analytics and summary |
+| `week08/` | Customer analytics, RFM segments and summary |
 | `docs/` | Sprint notes |
 
 ## How to run
@@ -38,6 +39,7 @@ The data files are not included in this repository.
    8. `week05/inventory_health.py` (creates `week05/inventory_health.csv`)
    9. `week06/warehouse_analysis.py` (creates `week06/warehouse_performance.csv`)
    10. `week07/supplier_analysis.py` (creates `week07/supplier_performance.csv`)
+   11. `week08/customer_analysis.py` (creates `week08/customer_rfm.csv`)
 
 ## Phase 1 results (Weeks 1–3)
 | KPI | Result |
@@ -65,6 +67,8 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 |---|---|
 | Suppliers (Week 7) | Spend is spread almost equally across 8 suppliers (HHI 1,250, the lowest possible), so there is no dependency risk |
 | Delivery (Week 7) | On-time delivery is 84.20% to 85.33% for every supplier; reliability scores are not supported by delivery data |
+| Customers (Week 8) | Sales are spread evenly (top 20% of customers give 26.63%); only 25 customers have had no order for over 180 days |
+| Customer data (Week 8) | Customers table summary columns do not match order data, so RFM uses delivered sales orders |
 
 ## Data issues found
 - 2,370 blank received dates, all on cancelled purchase orders
@@ -78,6 +82,7 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 - [Week 5 sprint note](docs/week05_sprint_note.md)
 - [Week 6 sprint note](docs/week06_sprint_note.md)
 - [Week 7 sprint note](docs/week07_sprint_note.md)
+- [Week 8 sprint note](docs/week08_sprint_note.md)
 - [Data quality report](week02/week01_data_quality_report.md)
 - [KPI summary](week03/week01_kpi_summary.md)
 - [Data dictionary](week03/data_dictionary_final.csv)
@@ -85,3 +90,4 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 - [Inventory health summary](week05/week05_inventory_summary.md)
 - [Warehouse operations summary](week06/week06_warehouse_summary.md)
 - [Supplier analytics summary](week07/week07_supplier_summary.md)
+- [Customer analytics summary](week08/week08_customer_summary.md)
