@@ -1,0 +1,9 @@
+supplier_id,supplier_name,supplier_type,product_category,lead_time_days,reliability_score,orders,cancelled,cancel_pct,received_orders,spend,on_time_pct,avg_delay_days,actual_lead_days,avg_days_when_late,spend_share_pct
+SUP0005,Tianjin OEM Supplies,OEM,Small Parts,28,3,3044,290,9.53,2754,40256023887.03,85.33,0.49,28.49,3.86,12.9
+SUP0001,Shenzhen OEM Supplies,OEM,Medium Parts,19,5,2944,291,9.88,2653,39439157083.27,84.92,0.5,19.5,3.95,12.64
+SUP0008,Hangzhou OEM Supplies,OEM,Small Parts,26,4,3010,288,9.57,2722,39246104325.24,84.2,0.55,26.55,3.94,12.58
+SUP0003,Shanghai Distributor Supplies,Distributor,Large Parts,16,4,3033,310,10.22,2723,39188775296.85,85.02,0.53,16.53,4.19,12.56
+SUP0006,Qingdao Distributor Supplies,Distributor,Large Parts,10,3,3038,286,9.41,2752,39111078783.99,85.21,0.5,10.5,4.02,12.53
+SUP0007,Suzhou Local Vendor Supplies,Local Vendor,Medium Parts,12,5,3028,301,9.94,2727,39045581644.58,84.67,0.53,12.53,4.01,12.51
+SUP0004,Ningbo Distributor Supplies,Distributor,Large Parts,18,3,2966,302,10.18,2664,38025017578.72,84.83,0.5,18.5,3.9,12.19
+SUP0002,Guangzhou Local Vendor Supplies,Local Vendor,Small Parts,10,5,2937,302,10.28,2635,37715690508.02,84.97,0.52,10.52,4.02,12.09
