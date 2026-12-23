@@ -4,8 +4,18 @@ A 12-week analytics project (CadetX virtual work experience) on supplier, produc
 
 **Participant:** Maryam Shaikh (solo)
 
+**Status:** All 12 weekly sprints completed.
+
 ## Goal
 Use historical data to understand product movement, check inventory health, review warehouse and supplier performance, and support better decisions.
+
+## Key findings
+- Sales are flat at about 3.7bn to 3.9bn a year (22.96bn in total). 2024 is the lowest year, 3.8% below 2023.
+- 10 of 30 products give 81.53% of sales, and two products give about 36%.
+- Stock figures look unrealistic (333 times maximum stock, stock IN 18 times OUT), so they are treated as a data limitation.
+- The 8 suppliers perform almost identically (HHI 1,250, on-time 84.90%, cancellation 9.88%).
+- 23.6% of customers are At Risk or Lost; Central and North East regions have very low sales.
+- Demand is flat, with a 2025 forecast of 205,824 units (3.0% above 2024). 1,157 unusual rows were flagged for checking.
 
 ## Dataset
 12 CSV files from the CadetX portal: branches, customers, inventory_master, invoices, payments, products, purchase_orders_header, purchase_orders_lines, sales_orders_header, sales_orders_lines, stock_ledger and suppliers.
@@ -26,6 +36,7 @@ The data files are not included in this repository.
 | `week09/` | Demand forecast, reorder points and summary |
 | `week10/` | Dashboards (PNG), Power BI sales dashboard, KPI framework and summary |
 | `week11/` | Anomaly detection, flagged rows and strategy recommendations |
+| `week12/` | Final presentation (PowerPoint and PDF) |
 | `docs/` | Sprint notes |
 
 ## How to run
@@ -88,6 +99,8 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 | Anomalies (Week 11) | 1,157 unusual rows found with z-scores: 220 large or small orders, 931 deliveries 6 or 7 days late, 2 unusual months (July 2020 high, February 2019 low) and 4 high product-months |
 | Recommendations (Week 11) | Check the stock data first, protect the top two products, win back At Risk and Lost customers, and set supplier delivery targets |
 
+| Final presentation (Week 12) | 12 slides covering the whole project: `week12/week12_final_presentation.pptx` and `.pdf` |
+
 ## Data issues found
 - 2,370 blank received dates, all on cancelled purchase orders
 - Duplicate invoice and payment IDs (kept, with unique keys; affected invoice links flagged)
@@ -104,6 +117,7 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 - [Week 9 sprint note](docs/week09_sprint_note.md)
 - [Week 10 sprint note](docs/week10_sprint_note.md)
 - [Week 11 sprint note](docs/week11_sprint_note.md)
+- [Week 12 sprint note](docs/week12_sprint_note.md)
 - [Data quality report](week02/week01_data_quality_report.md)
 - [KPI summary](week03/week01_kpi_summary.md)
 - [Data dictionary](week03/data_dictionary_final.csv)
@@ -115,3 +129,5 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 - [Forecasting and reorder summary](week09/week09_forecast_summary.md)
 - [Dashboards and KPI summary](week10/week10_dashboard_summary.md)
 - [Anomaly detection and recommendations](week11/week11_anomaly_summary.md)
+- [Final presentation (PDF)](week12/week12_final_presentation.pdf)
+- [Final presentation (PowerPoint)](week12/week12_final_presentation.pptx)
