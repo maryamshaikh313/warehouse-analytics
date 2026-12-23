@@ -25,6 +25,7 @@ The data files are not included in this repository.
 | `week08/` | Customer analytics, RFM segments and summary |
 | `week09/` | Demand forecast, reorder points and summary |
 | `week10/` | Dashboards (PNG), Power BI sales dashboard, KPI framework and summary |
+| `week11/` | Anomaly detection, flagged rows and strategy recommendations |
 | `docs/` | Sprint notes |
 
 ## How to run
@@ -44,6 +45,7 @@ The data files are not included in this repository.
    11. `week08/customer_analysis.py` (creates `week08/customer_rfm.csv`)
    12. `week09/demand_forecast.py` (creates `week09/forecast_2025.csv` and `week09/reorder_points.csv`)
    13. `week10/dashboards.py` (creates four dashboard PNG files and `week10/kpi_framework.csv`; needs `week08/customer_rfm.csv`)
+   14. `week11/anomaly_detection.py` (creates `week11/anomalies.csv`)
 
 ## Phase 1 results (Weeks 1–3)
 | KPI | Result |
@@ -83,6 +85,8 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 | KPI framework (Week 10) | 11 KPIs in `week10/kpi_framework.csv`; values agree with earlier weeks |
 | Sales (Week 10) | Sales are flat at about 3.7bn to 3.9bn a year; 2024 is the lowest; P015 and P014 lead product sales |
 | Customers (Week 10) | 23.6% of customers are At Risk or Lost; Central and North East regions have very low sales |
+| Anomalies (Week 11) | 1,157 unusual rows found with z-scores: 220 large or small orders, 931 deliveries 6 or 7 days late, 2 unusual months (July 2020 high, February 2019 low) and 4 high product-months |
+| Recommendations (Week 11) | Check the stock data first, protect the top two products, win back At Risk and Lost customers, and set supplier delivery targets |
 
 ## Data issues found
 - 2,370 blank received dates, all on cancelled purchase orders
@@ -99,6 +103,7 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 - [Week 8 sprint note](docs/week08_sprint_note.md)
 - [Week 9 sprint note](docs/week09_sprint_note.md)
 - [Week 10 sprint note](docs/week10_sprint_note.md)
+- [Week 11 sprint note](docs/week11_sprint_note.md)
 - [Data quality report](week02/week01_data_quality_report.md)
 - [KPI summary](week03/week01_kpi_summary.md)
 - [Data dictionary](week03/data_dictionary_final.csv)
@@ -109,3 +114,4 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 - [Customer analytics summary](week08/week08_customer_summary.md)
 - [Forecasting and reorder summary](week09/week09_forecast_summary.md)
 - [Dashboards and KPI summary](week10/week10_dashboard_summary.md)
+- [Anomaly detection and recommendations](week11/week11_anomaly_summary.md)
