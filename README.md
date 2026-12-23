@@ -24,10 +24,11 @@ The data files are not included in this repository.
 | `week07/` | Supplier analytics and summary |
 | `week08/` | Customer analytics, RFM segments and summary |
 | `week09/` | Demand forecast, reorder points and summary |
+| `week10/` | Dashboards (PNG), Power BI sales dashboard, KPI framework and summary |
 | `docs/` | Sprint notes |
 
 ## How to run
-1. Install Python and pandas (`pip install pandas`).
+1. Install Python, pandas and matplotlib (`pip install pandas matplotlib`).
 2. Place the 12 CSV files in a `data/` folder at the project root.
 3. Run each script from inside its own folder, in this order:
    1. `week01/data_profiling.py`
@@ -42,6 +43,7 @@ The data files are not included in this repository.
    10. `week07/supplier_analysis.py` (creates `week07/supplier_performance.csv`)
    11. `week08/customer_analysis.py` (creates `week08/customer_rfm.csv`)
    12. `week09/demand_forecast.py` (creates `week09/forecast_2025.csv` and `week09/reorder_points.csv`)
+   13. `week10/dashboards.py` (creates four dashboard PNG files and `week10/kpi_framework.csv`; needs `week08/customer_rfm.csv`)
 
 ## Phase 1 results (Weeks 1–3)
 | KPI | Result |
@@ -74,6 +76,14 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 | Forecast (Week 9) | Demand is flat across months (no seasonality); 2025 forecast is about 17,152 units per month, 3.0% above 2024 |
 | Reorder (Week 9) | No product needs reordering; stock covers more than 30,000 days of demand, so stock figures are treated as a data limitation |
 
+## Phase 4 results (Weeks 10–12)
+| Area | Result |
+|---|---|
+| Dashboards (Week 10) | Four dashboards (sales, inventory, suppliers, customers) in Python in `week10/`; the sales dashboard is also built in Power BI (`week10/powerbi/`) |
+| KPI framework (Week 10) | 11 KPIs in `week10/kpi_framework.csv`; values agree with earlier weeks |
+| Sales (Week 10) | Sales are flat at about 3.7bn to 3.9bn a year; 2024 is the lowest; P015 and P014 lead product sales |
+| Customers (Week 10) | 23.6% of customers are At Risk or Lost; Central and North East regions have very low sales |
+
 ## Data issues found
 - 2,370 blank received dates, all on cancelled purchase orders
 - Duplicate invoice and payment IDs (kept, with unique keys; affected invoice links flagged)
@@ -88,6 +98,7 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 - [Week 7 sprint note](docs/week07_sprint_note.md)
 - [Week 8 sprint note](docs/week08_sprint_note.md)
 - [Week 9 sprint note](docs/week09_sprint_note.md)
+- [Week 10 sprint note](docs/week10_sprint_note.md)
 - [Data quality report](week02/week01_data_quality_report.md)
 - [KPI summary](week03/week01_kpi_summary.md)
 - [Data dictionary](week03/data_dictionary_final.csv)
@@ -97,3 +108,4 @@ Stock figures and branch table revenue do not agree well with other data, so rel
 - [Supplier analytics summary](week07/week07_supplier_summary.md)
 - [Customer analytics summary](week08/week08_customer_summary.md)
 - [Forecasting and reorder summary](week09/week09_forecast_summary.md)
+- [Dashboards and KPI summary](week10/week10_dashboard_summary.md)
