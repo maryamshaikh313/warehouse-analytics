@@ -17,6 +17,21 @@ Use historical data to understand product movement, check inventory health, revi
 - 23.6% of customers are At Risk or Lost; Central and North East regions have very low sales.
 - Demand is flat, with a 2025 forecast of 205,824 units (3.0% above 2024). 1,157 unusual rows were flagged for checking.
 
+## Dashboards
+
+### Interactive Sales Dashboard (Power BI & DAX)
+![Power BI Sales Dashboard](week10/powerbi/powerbi_sales_dashboard.png)
+
+### Automated Executive Dashboards (Python & Matplotlib)
+
+| Sales | Inventory |
+| :---: | :---: |
+| ![Sales Dashboard](week10/dashboard_sales.png) | ![Inventory Dashboard](week10/dashboard_inventory.png) |
+
+| Suppliers | Customers |
+| :---: | :---: |
+| ![Supplier Dashboard](week10/dashboard_suppliers.png) | ![Customer Dashboard](week10/dashboard_customers.png) |
+
 ## Dataset
 12 CSV files from the CadetX portal: branches, customers, inventory_master, invoices, payments, products, purchase_orders_header, purchase_orders_lines, sales_orders_header, sales_orders_lines, stock_ledger and suppliers.
 
