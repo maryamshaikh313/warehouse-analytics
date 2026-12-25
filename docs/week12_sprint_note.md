@@ -18,5 +18,5 @@ Prepare the final presentation and finish the repository as a complete portfolio
 
 ## Next steps
 - Add targets to the KPI framework
-- Build interactive dashboards in Power BI or Streamlit
+- Extend the Power BI dashboard to inventory, supplier and customer pages
 - Add inventory aging, customer lifetime value and cohort analysis
